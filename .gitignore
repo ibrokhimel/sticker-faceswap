@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.env
+
+# Personal face photos
+faces/
+
+# Downloaded / generated media
+data/stickers/
+data/previews/
+out/
+work/
+
+# Local tool state
+.claude-flow/
